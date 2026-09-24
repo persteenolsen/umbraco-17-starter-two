@@ -30,15 +30,15 @@
     <CopyRazorGenerateFilesToPublishDirectory>true</CopyRazorGenerateFilesToPublishDirectory>
   </PropertyGroup>
 
-  <!--16-11-2025 - Enable codeblock for Development / Disable for Production-->
-  <PropertyGroup>
+  <!--24-09-2026 - Enable codeblock for Development / Disable for Production-->
+  <!--<PropertyGroup>
    
     <RazorCompileOnBuild>false</RazorCompileOnBuild>
     <RazorCompileOnPublish>false</RazorCompileOnPublish>
 
-  </PropertyGroup>
+  </PropertyGroup>-->
 
- <!--16-11-2025 - Enable codeblock for Development / Disable for Production-->
+ <!--24-09-2026 - Enable codeblock for Development / Disable for Production-->
 
  <!--Note: Not needed because of the above code block-->
  <!--<ItemGroup>
